@@ -1,0 +1,35 @@
+{
+  "explorer.confirmDragAndDrop": false,
+  "editor.detectIndentation": false,
+  "editor.cursorBlinking": "solid",
+  "editor.cursorStyle": "block",
+  "workbench.iconTheme": "Monokai Pro Icons",
+  "editor.tabSize": 2,
+  "editor.renderWhitespace": "boundary",
+  "cmake.configureOnOpen": true,
+  "C_Cpp.intelliSenseEngineFallback": "Enabled",
+  "editor.accessibilitySupport": "off",
+  "workbench.colorTheme": "Monokai Pro",
+  "C_Cpp.default.cppStandard": "c++14",
+  "C_Cpp.default.cStandard": "c14",
+  "editor.wordWrap": "wordWrapColumn",
+  "editor.wordWrapColumn": 100,
+  "editor.formatOnSaveMode": "file",
+  "debug.onTaskErrors": "abort",
+  "C_Cpp.errorSquiggles": "Disabled",
+  "editor.formatOnSave": true,
+  "window.zoomLevel": 2,
+  "[cpp]": {
+    "editor.suggest.insertMode": "insert",
+    "editor.defaultFormatter": null
+  },
+  "C_Cpp.suggestSnippets": false,
+  "cmake.pinnedCommands": [
+    "workbench.action.tasks.configureTaskRunner",
+    "workbench.action.tasks.runTask"
+  ],
+  "editor.quickSuggestionsDelay": 100000,
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.indentSize": "tabSize",
+  "editor.autoIndent": "none",
+}
